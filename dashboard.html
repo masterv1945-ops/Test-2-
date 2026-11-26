@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد | دمو پرو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        دمو پرو
+      </a>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">📊 داشبورد</a>
+        <a href="#">👥 کاربران</a>
+        <a href="#">📦 محصولات</a>
+        <a href="#">📈 گزارش‌ها</a>
+        <a href="settings.html">⚙️ تنظیمات</a>
+        <a href="index.html">🏠 صفحه اصلی</a>
+        <a href="login.html">🚪 خروج</a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="dashboard-main">
+      <div class="dashboard-header">
+        <div>
+          <h2 style="margin-bottom:0.25rem;">سلام، مدیر عزیز 👋</h2>
+          <p style="color:var(--text-muted);font-size:0.9rem;" class="live-clock"></p>
+        </div>
+        <div style="display:flex;gap:0.75rem;align-items:center;">
+          <button class="theme-toggle" aria-label="تغییر تم">🌙</button>
+          <a href="settings.html" class="btn btn-sm btn-ghost">تنظیمات</a>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="dashboard-cards">
+        <div class="card dash-card">
+          <div class="label">درآمد ماهانه</div>
+          <div class="value">۱۲۸ میلیون</div>
+          <div class="change up">↑ ۱۲٪ نسبت به ماه قبل</div>
+        </div>
+        <div class="card dash-card">
+          <div class="label">کاربران جدید</div>
+          <div class="value">۱٬۲۴۰</div>
+          <div class="change up">↑ ۸٪</div>
+        </div>
+        <div class="card dash-card">
+          <div class="label">سفارش‌ها</div>
+          <div class="value">۳۸۵</div>
+          <div class="change down">↓ ۳٪</div>
+        </div>
+        <div class="card dash-card">
+          <div class="label">نرخ تبدیل</div>
+          <div class="value">۴.۸٪</div>
+          <div class="change up">↑ ۰.۶٪</div>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="card">
+        <h3 style="margin-bottom:1.25rem;">آخرین سفارش‌ها</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>شناسه</th>
+                <th>مشتری</th>
+                <th>محصول</th>
+                <th>مبلغ</th>
+                <th>وضعیت</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#۱۰۲۴</td>
+                <td>علی محمدی</td>
+                <td>پلن حرفه‌ای</td>
+                <td>۲٬۴۰۰٬۰۰۰</td>
+                <td><span class="status-badge status-success">موفق</span></td>
+              </tr>
+              <tr>
+                <td>#۱۰۲۳</td>
+                <td>سارا احمدی</td>
+                <td>پلن پایه</td>
+                <td>۸۹۰٬۰۰۰</td>
+                <td><span class="status-badge status-warning">در انتظار</span></td>
+              </tr>
+              <tr>
+                <td>#۱۰۲۲</td>
+                <td>رضا کریمی</td>
+                <td>پلن سازمانی</td>
+                <td>۷٬۵۰۰٬۰۰۰</td>
+                <td><span class="status-badge status-success">موفق</span></td>
+              </tr>
+              <tr>
+                <td>#۱۰۲۱</td>
+                <td>مریم حسینی</td>
+                <td>پلن حرفه‌ای</td>
+                <td>۲٬۴۰۰٬۰۰۰</td>
+                <td><span class="status-badge status-danger">لغو شده</span></td>
+              </tr>
+              <tr>
+                <td>#۱۰۲۰</td>
+                <td>حسین نوری</td>
+                <td>پلن پایه</td>
+                <td>۸۹۰٬۰۰۰</td>
+                <td><span class="status-badge status-success">موفق</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top:1.5rem;text-align:center;">
+        <a href="index.html" class="btn btn-outline">بازگشت به صفحه اصلی</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

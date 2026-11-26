@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود | دمو پرو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card glass">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        دمو پرو
+      </a>
+      <h2>ورود به حساب</h2>
+      <p class="subtitle">برای دسترسی به داشبورد وارد شوید</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">ایمیل</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="email@example.com" value="demo@demopro.ir">
+        </div>
+        <div class="form-group">
+          <label for="loginPass">رمز عبور</label>
+          <input type="password" id="loginPass" class="form-control" placeholder="••••••••" value="demo1234">
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem;font-size:0.9rem;">
+          <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;">
+            <input type="checkbox" checked> مرا به خاطر بسپار
+          </label>
+          <a href="#">فراموشی رمز؟</a>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">ورود</button>
+      </form>
+
+      <div class="divider">یا</div>
+      <a href="register.html" class="btn btn-outline btn-block">ساخت حساب جدید</a>
+
+      <p class="auth-footer">
+        <a href="index.html">← بازگشت به صفحه اصلی</a>
+      </p>
+    </div>
+  </div>
+
+  <button class="theme-toggle" style="position:fixed;top:1.5rem;left:1.5rem;" aria-label="تغییر تم">🌙</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

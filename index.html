@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="وب‌سایت آزمایشی حرفه‌ای با طراحی مدرن، گلس‌مورفیسم و امکانات تعاملی">
+  <title>دمو پرو | وب‌سایت آزمایشی حرفه‌ای</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        دمو پرو
+      </a>
+
+      <div class="nav-links">
+        <a href="#home" class="active">خانه</a>
+        <a href="#features">امکانات</a>
+        <a href="#cards">محصولات</a>
+        <a href="#stats">آمار</a>
+        <a href="#gallery">گالری</a>
+        <a href="#news">اخبار</a>
+        <a href="#contact">تماس</a>
+      </div>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <i class="icon-search"></i>
+          <input type="text" id="liveSearch" placeholder="جست‌وجو...">
+        </div>
+        <span class="live-clock" style="display:none;margin-left:0.5rem;"></span>
+        <button class="theme-toggle" aria-label="تغییر تم">🌙</button>
+        <a href="login.html" class="btn btn-sm btn-primary">ورود</a>
+        <button class="hamburger" aria-label="منو">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="overlay"></div>
+  <div class="mobile-menu">
+    <a href="#home">خانه</a>
+    <a href="#features">امکانات</a>
+    <a href="#cards">محصولات</a>
+    <a href="#stats">آمار</a>
+    <a href="#gallery">گالری</a>
+    <a href="#news">اخبار</a>
+    <a href="#contact">تماس</a>
+    <a href="login.html">ورود / ثبت‌نام</a>
+    <a href="dashboard.html">داشبورد</a>
+    <a href="settings.html">تنظیمات</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text reveal">
+          <h1>تجربه طراحی <span class="gradient-text">حرفه‌ای</span><br>در یک دمو واقعی</h1>
+          <p>وب‌سایتی مدرن با گلس‌مورفیسم، انیمیشن‌های نرم، تم تاریک/روشن و تمام جزئیات یک محصول تجاری واقعی. کاملاً واکنش‌گرا و آماده GitHub Pages.</p>
+          <div class="hero-btns">
+            <a href="#features" class="btn btn-primary">شروع کنید</a>
+            <a href="dashboard.html" class="btn btn-outline">مشاهده داشبورد</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+          </div>
+          <div class="hero-card glass">
+            <div class="hero-card-header">
+              <div class="hero-card-avatar">DP</div>
+              <div>
+                <strong>دمو پرو</strong>
+                <div style="font-size:0.8rem;color:var(--text-muted);">سیستم مدیریت پیشرفته</div>
+              </div>
+            </div>
+            <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:0.5rem;">وضعیت سیستم عالی است. تمام سرویس‌ها فعال می‌باشند.</p>
+            <div class="hero-stats-mini">
+              <div class="stat-mini">
+                <div class="num" data-count="98" data-suffix="%">0%</div>
+                <div class="label">آپتایم</div>
+              </div>
+              <div class="stat-mini">
+                <div class="num" data-count="1240">0</div>
+                <div class="label">کاربر فعال</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title reveal">امکانات <span class="gradient-text">پیشرفته</span></h2>
+      <p class="section-subtitle reveal">طراحی شده برای نمایش بهترین تجربه‌های کاربری و رابط کاربری مدرن</p>
+      <div class="features-grid">
+        <div class="card feature-card reveal" data-search="طراحی گلس مورفیسم مدرن">
+          <div class="feature-icon">✨</div>
+          <h3>گلس‌مورفیسم</h3>
+          <p>کارت‌ها و المان‌های شیشه‌ای با افکت blur و سایه‌های نرم برای حس عمق و لوکس بودن</p>
+        </div>
+        <div class="card feature-card reveal" data-search="تم تاریک روشن">
+          <div class="feature-icon">🌓</div>
+          <h3>تم تاریک و روشن</h3>
+          <p>تغییر تم در لحظه با ذخیره در مرورگر. تجربه راحت در هر شرایط نوری</p>
+        </div>
+        <div class="card feature-card reveal" data-search="انیمیشن اسکرول">
+          <div class="feature-icon">🎬</div>
+          <h3>انیمیشن‌های نرم</h3>
+          <p>بارگذاری تدریجی عناصر هنگام اسکرول، شمارنده‌های متحرک و افکت‌های hover حرفه‌ای</p>
+        </div>
+        <div class="card feature-card reveal" data-search="واکنش گرا موبایل">
+          <div class="feature-icon">📱</div>
+          <h3>کاملاً واکنش‌گرا</h3>
+          <p>طراحی دقیق برای موبایل، تبلت و دسکتاپ با منوی موبایل انیمیشنی</p>
+        </div>
+        <div class="card feature-card reveal" data-search="فرم اعتبارسنجی">
+          <div class="feature-icon">📝</div>
+          <h3>فرم‌های هوشمند</h3>
+          <p>اعتبارسنجی سمت کلاینت، اعلان‌های لحظه‌ای و تجربه کاربری روان</p>
+        </div>
+        <div class="card feature-card reveal" data-search="داشبورد مدیریت">
+          <div class="feature-icon">📊</div>
+          <h3>داشبورد مدیریتی</h3>
+          <p>صفحه داشبورد آزمایشی با کارت‌های آماری، جدول و سایدبار حرفه‌ای</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Cards -->
+  <section class="section" id="cards" style="background:var(--bg-secondary);">
+    <div class="container">
+      <h2 class="section-title reveal">کارت‌های <span class="gradient-text">تعاملی</span></h2>
+      <p class="section-subtitle reveal">روی هر کارت کلیک کنید و افکت hover را تجربه کنید</p>
+      <div class="cards-grid">
+        <div class="card interactive-card reveal" data-search="طراحی رابط کاربری">
+          <div class="card-img" style="background:linear-gradient(135deg,#0a1628,#00d4ff);">🎨</div>
+          <div class="card-body">
+            <span class="card-tag">طراحی</span>
+            <h3>رابط کاربری مدرن</h3>
+            <p>الهام گرفته از بهترین محصولات بین‌المللی با تمرکز بر جزئیات</p>
+          </div>
+        </div>
+        <div class="card interactive-card reveal" data-search="توسعه فرانت اند">
+          <div class="card-img" style="background:linear-gradient(135deg,#1e3a5f,#6366f1);">💻</div>
+          <div class="card-body">
+            <span class="card-tag">توسعه</span>
+            <h3>کدنویسی تمیز</h3>
+            <p>HTML، CSS و JavaScript خالص بدون وابستگی سنگین</p>
+          </div>
+        </div>
+        <div class="card interactive-card reveal" data-search="تجربه کاربری">
+          <div class="card-img" style="background:linear-gradient(135deg,#0f172a,#22d3ee);">🚀</div>
+          <div class="card-body">
+            <span class="card-tag">UX</span>
+            <h3>تجربه کاربری عالی</h3>
+            <p>تعامل واقعی، بازخورد فوری و جریان کاربری روان</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="stats-section reveal">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-num" data-count="12500" data-suffix="+">0</div>
+            <div class="stat-label">کاربر فعال</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="98" data-suffix="%">0</div>
+            <div class="stat-label">رضایت مشتریان</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="340" data-suffix="+">0</div>
+            <div class="stat-label">پروژه موفق</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="24" data-suffix="/۷">0</div>
+            <div class="stat-label">پشتیبانی</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section-title reveal">گالری <span class="gradient-text">تصاویر</span></h2>
+      <p class="section-subtitle reveal">نمونه‌کارهای طراحی شده با گرادیان‌های زیبا</p>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g1"></div>
+          <div class="gallery-overlay">
+            <h4>داشبورد آنالیتیکس</h4>
+            <span>رابط کاربری</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g2"></div>
+          <div class="gallery-overlay">
+            <h4>صفحه فرود محصول</h4>
+            <span>طراحی وب</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g3"></div>
+          <div class="gallery-overlay">
+            <h4>اپلیکیشن موبایل</h4>
+            <span>UI Kit</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g4"></div>
+          <div class="gallery-overlay">
+            <h4>سیستم نوتیفیکیشن</h4>
+            <span>کامپوننت</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g5"></div>
+          <div class="gallery-overlay">
+            <h4>پنل تنظیمات</h4>
+            <span>داشبورد</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <div class="gallery-bg g6"></div>
+          <div class="gallery-overlay">
+            <h4>کارت‌های آماری</h4>
+            <span>ویجت</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" style="background:var(--bg-secondary);">
+    <div class="container">
+      <h2 class="section-title reveal">آخرین <span class="gradient-text">اخبار</span></h2>
+      <p class="section-subtitle reveal">مطالب آزمایشی برای نمایش بخش بلاگ</p>
+      <div class="news-grid">
+        <article class="card news-card reveal" data-search="طراحی رابط کاربری جدید">
+          <div class="news-date">۱۵ آبان ۱۴۰۳</div>
+          <h3>رونمایی از سیستم طراحی جدید</h3>
+          <p>نسخه جدید سیستم طراحی با تمرکز بر دسترسی‌پذیری و تجربه کاربری بهتر منتشر شد.</p>
+          <div class="news-meta">
+            <span>⏱ ۵ دقیقه مطالعه</span>
+            <span>👤 تیم محصول</span>
+          </div>
+        </article>
+        <article class="card news-card reveal" data-search="به‌روزرسانی امنیت">
+          <div class="news-date">۱۰ آبان ۱۴۰۳</div>
+          <h3>به‌روزرسانی امنیتی مهم</h3>
+          <p>لایه‌های حفاظتی جدید برای محافظت از داده‌های کاربران اضافه شده است.</p>
+          <div class="news-meta">
+            <span>⏱ ۳ دقیقه مطالعه</span>
+            <span>👤 تیم امنیت</span>
+          </div>
+        </article>
+        <article class="card news-card reveal" data-search="قابلیت تم تاریک">
+          <div class="news-date">۵ آبان ۱۴۰۳</div>
+          <h3>پشتیبانی کامل از تم تاریک</h3>
+          <p>حالا می‌توانید بین حالت روشن و تاریک جابه‌جا شوید و تنظیمات ذخیره می‌شود.</p>
+          <div class="news-meta">
+            <span>⏱ ۴ دقیقه مطالعه</span>
+            <span>👤 تیم فرانت‌اند</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">تماس با <span class="gradient-text">ما</span></h2>
+      <p class="section-subtitle reveal">فرم تماس با اعتبارسنجی کامل (نمایشی)</p>
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <h3>بیایید صحبت کنیم</h3>
+          <p>برای سوالات، پیشنهادات یا همکاری با ما در ارتباط باشید. تیم ما در سریع‌ترین زمان پاسخگو خواهد بود.</p>
+          <div class="contact-item">
+            <div class="icon">📧</div>
+            <div>
+              <strong>ایمیل</strong>
+              <div style="color:var(--text-secondary);font-size:0.9rem;">hello@demopro.ir</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <strong>آدرس</strong>
+              <div style="color:var(--text-secondary);font-size:0.9rem;">تهران، خیابان ولیعصر</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">🕐</div>
+            <div>
+              <strong>ساعات کاری</strong>
+              <div style="color:var(--text-secondary);font-size:0.9rem;">شنبه تا چهارشنبه ۹ تا ۱۸</div>
+            </div>
+          </div>
+        </div>
+        <form class="card reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">نام و نام خانوادگی</label>
+            <input type="text" id="name" class="form-control" placeholder="نام خود را وارد کنید">
+            <div class="error-msg">این فیلد الزامی است</div>
+          </div>
+          <div class="form-group">
+            <label for="email">ایمیل</label>
+            <input type="email" id="email" class="form-control" placeholder="email@example.com">
+            <div class="error-msg">ایمیل معتبر وارد کنید</div>
+          </div>
+          <div class="form-group">
+            <label for="message">پیام</label>
+            <textarea id="message" class="form-control" placeholder="پیام خود را بنویسید..."></textarea>
+            <div class="error-msg">پیام نمی‌تواند خالی باشد</div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">ارسال پیام</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color:#fff;">
+            <span class="logo-icon">◆</span>
+            دمو پرو
+          </a>
+          <p>یک وب‌سایت آزمایشی حرفه‌ای برای نمایش کیفیت طراحی، انیمیشن و تجربه کاربری مدرن.</p>
+        </div>
+        <div class="footer-links">
+          <h4>صفحات</h4>
+          <a href="index.html">خانه</a>
+          <a href="login.html">ورود</a>
+          <a href="register.html">ثبت‌نام</a>
+          <a href="dashboard.html">داشبورد</a>
+        </div>
+        <div class="footer-links">
+          <h4>امکانات</h4>
+          <a href="#features">ویژگی‌ها</a>
+          <a href="#gallery">گالری</a>
+          <a href="#news">اخبار</a>
+          <a href="settings.html">تنظیمات</a>
+        </div>
+        <div class="footer-links">
+          <h4>ارتباط</h4>
+          <a href="#contact">تماس با ما</a>
+          <a href="#">حریم خصوصی</a>
+          <a href="#">شرایط استفاده</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ۱۴۰۳ دمو پرو — ساخته شده برای نمایش</span>
+        <div class="social-links">
+          <a href="#" aria-label="توییتر">𝕏</a>
+          <a href="#" aria-label="گیت‌هاب">⌘</a>
+          <a href="#" aria-label="لینکدین">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" aria-label="بازگشت به بالا">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

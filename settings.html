@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تنظیمات | دمو پرو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">◆</span>
+        دمو پرو
+      </a>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="تغییر تم">🌙</button>
+        <a href="dashboard.html" class="btn btn-sm btn-ghost">داشبورد</a>
+        <a href="index.html" class="btn btn-sm btn-primary">خانه</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top:6rem;">
+    <div class="container">
+      <h2 class="section-title">تنظیمات <span class="gradient-text">ظاهر و تجربه</span></h2>
+      <p class="section-subtitle">تغییرات به‌صورت محلی در مرورگر ذخیره می‌شوند</p>
+
+      <div class="settings-grid">
+        <div class="card settings-menu">
+          <a href="#" class="active">ظاهر</a>
+          <a href="#">اعلان‌ها</a>
+          <a href="#">حریم خصوصی</a>
+          <a href="#">حساب کاربری</a>
+        </div>
+
+        <div class="card settings-panel">
+          <h3>ظاهر و تم</h3>
+
+          <div class="setting-item">
+            <div>
+              <strong>تم تاریک</strong>
+              <div style="font-size:0.85rem;color:var(--text-muted);">فعال‌سازی حالت شب</div>
+            </div>
+            <button class="toggle-switch" id="themeToggleSetting" data-setting="darkMode" aria-label="تم تاریک"></button>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>انیمیشن‌ها</strong>
+              <div style="font-size:0.85rem;color:var(--text-muted);">نمایش انیمیشن‌های نرم هنگام اسکرول</div>
+            </div>
+            <button class="toggle-switch active" data-setting="animations" aria-label="انیمیشن"></button>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>اعلان‌های نمایشی</strong>
+              <div style="font-size:0.85rem;color:var(--text-muted);">نمایش toastهای اطلاعاتی</div>
+            </div>
+            <button class="toggle-switch active" data-setting="toasts" aria-label="اعلان"></button>
+          </div>
+
+          <div class="setting-item">
+            <div>
+              <strong>ساعت زنده</strong>
+              <div style="font-size:0.85rem;color:var(--text-muted);">نمایش تاریخ و ساعت جاری</div>
+            </div>
+            <button class="toggle-switch active" data-setting="clock" aria-label="ساعت"></button>
+          </div>
+
+          <div style="margin-top:2rem;">
+            <h3 style="margin-bottom:1rem;">تغییر تم سریع</h3>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+              <button class="btn btn-primary theme-toggle">تغییر تم روشن / تاریک</button>
+              <button class="btn btn-outline" onclick="localStorage.clear();location.reload();">بازنشانی تنظیمات</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="index.html" class="btn btn-ghost">بازگشت به صفحه اصلی</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Sync theme toggle with current theme
+    document.addEventListener('DOMContentLoaded', () => {
+      const theme = document.documentElement.getAttribute('data-theme');
+      const settingToggle = document.getElementById('themeToggleSetting');
+      if (settingToggle && theme === 'dark') {
+        settingToggle.classList.add('active');
+      }
+      settingToggle?.addEventListener('click', () => {
+        // The main theme toggle logic is already in main.js via .theme-toggle
+        // This button also triggers theme change
+        document.querySelector('.theme-toggle')?.click();
+      });
+    });
+  </script>
+</body>
+</html>
